@@ -3,9 +3,9 @@
 ## Team and Title Details
 Game Title: Candy Crush Saga
 ### Team
-Marwan Mohamed – 101220566
-Brendan Pek Chong – 101207815
-Samuel Tiang Zheng - 101214501
+* Marwan Mohamed – 101220566
+* Brendan Pek Chong – 101207815
+* Samuel Tiang Zheng - 101214501
 ## Overview of the Gameplay
 ### Description
 The story of Candy Crush involves a girl called Tiffi who was found by Mr. Toffee in his shop located in Candy Town. Mr. Toffee took her in and brought her up as his daughter. Tiffi sets out to explore the magical land of Candy Kingdom.
