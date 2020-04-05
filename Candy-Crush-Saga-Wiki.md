@@ -6,6 +6,7 @@ Game Title: Candy Crush Saga
 * Marwan Mohamed – 101220566
 * Brendan Pek Chong – 101207815
 * Samuel Tiang Zheng - 101214501
+
 ## Overview of the Gameplay
 ### Description
 The story of Candy Crush involves a girl called Tiffi who was found by Mr. Toffee in his shop located in Candy Town. Mr. Toffee took her in and brought her up as his daughter. Tiffi sets out to explore the magical land of Candy Kingdom.
@@ -23,10 +24,10 @@ The audio style they use is also uses music that is catchy and mellow. The music
 
 ## Assets
 The assets used include:
-•	Icons for the User Interface: buttons, menus.
-•	Maps used to show the progress of the user.
-•	Characters that identify who the user is playing as.
-•	Animation effects used during gameplay such as when the user wins the level.
-•	Music that plays in the background while the user is in the game.
-•	Logo that represents the game.
-•	Sprites of the characters to show movement of the character.
+* Icons for the User Interface: buttons, menus.
+* Maps used to show the progress of the user.
+* Characters that identify who the user is playing as.
+* Animation effects used during gameplay such as when the user wins the level.
+* Music that plays in the background while the user is in the game.
+* Logo that represents the game.
+* Sprites of the characters to show movement of the character.
