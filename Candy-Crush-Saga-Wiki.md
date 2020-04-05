@@ -21,7 +21,9 @@ The audio style they use is also uses music that is catchy and mellow. The music
 ## User Interface
 
 ## Gameplay
+In this game, there is total of 6 different colour of candy with different shape that players can match in 3 and above. When player match 4 above of same colour and shape candy, a special candy will be produced. The special candy have some special effect taht will bring some impact to the the other candies.For examples, 4 candy match together will produce a special candy with horizontal or vertical strips. 
 
+The goal of the game is to use limited move to get higher score and more stars. The player need to swap 2 candy position so 3 candy with same colour can be line up and disappear, cause the candies above to fall down and fill in the space left, the may cause chain reaction and get higher score. 1 swap is counted 1 move. This game have a lot of levels and different level have different objective. When player achieve the objective of the level, the player will move to next level. As the player move on, the game will become more and more difficult. Some obstacles will appear and restrict player's move. 
 ## Assets
 The assets used include:
 * Icons for the User Interface: buttons, menus.
